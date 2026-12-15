@@ -21,3 +21,7 @@ A standalone, bilingual (Arabic/English) Progressive Web App tailored to a bottl
 - The password is a local access lock, not server-side authentication or encryption of the database.
 - This is a recordkeeping tool, not an ISO 22000/HACCP-certified system. Use approved factory procedures, specifications, limits, and release authority.
 - For production use, add secure server-side authentication, encrypted backups, audit logs, access roles, tested offline synchronization, and approved controlled forms.
+
+
+## Factory Area Cleaning & GMP update
+The GMP & Hygiene module supports separate inspection records for Storage Area, RO Material Area, Production Line, Compressor Room, Warehouse & Packaging, External Area & Drainage, and Toilets & Service Area. Each record captures date, shift, area, sub-area, checklist item, result, finding, corrective action, responsible person/department, due date, and follow-up status.
